@@ -188,23 +188,30 @@ The Tableau dashboard presents key marketing KPIs and visual insights in a struc
 
 ---
 
-## 👩‍💻 About the Author
+
+---
+
+## 👩‍💻 Author
 
 <div align="center">
 
-### **Simran Bhasin**
+**Simran Bhasin**
 
-**Aspiring Data Analyst | Data Science & Analytics Enthusiast**
+Data Analyst | Data Science & Machine Learning
 
-Passionate about data analysis, data visualization, and transforming raw data into meaningful business insights.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/simranbhasin310/) [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/simranbhasin310) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-gold?style=for-the-badge)](https://simranbhasin310.github.io/)
 
-<br>
+</div>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/simranbhasin310)
+---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/simranbhasin310/)
+<div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore%20Projects-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://my-portfolio-ten-alpha-98.vercel.app)
+*Thank you for exploring this project!*
+
+⭐ If you found this project valuable, consider giving the repository a star.
+
+*Developed as part of my learning journey in Data Science & Analytics.*
 
 </div>
 
