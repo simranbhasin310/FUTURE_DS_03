@@ -214,7 +214,3 @@ Data Analyst | Data Science & Machine Learning
 *Developed as part of my learning journey in Data Science & Analytics.*
 
 </div>
-
-**Thank You for Visiting! 💙**
-
-</div>
