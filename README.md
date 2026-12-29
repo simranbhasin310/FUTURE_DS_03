@@ -215,16 +215,6 @@ Data Analyst | Data Science & Machine Learning
 
 </div>
 
----
-
-<div align="center">
-
-**Future Interns | Data Science & Analytics Internship**
-
-*Task 3 – Marketing Funnel & Conversion Performance Analysis*
-
-⭐ If you found this project useful, consider giving the repository a star!
-
 **Thank You for Visiting! 💙**
 
 </div>
