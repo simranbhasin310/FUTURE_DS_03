@@ -104,7 +104,7 @@ The Tableau dashboard provides a consolidated overview of marketing campaign per
 
 ### Marketing Funnel Dashboard
 
-<img src="Marketing_Funnel_Dashboard.png" alt="Marketing Funnel and Conversion Performance Tableau Dashboard" width="100%">
+<img src="Marketing_Funnel.png" alt="Marketing Funnel and Conversion Performance Tableau Dashboard" width="100%">
 
 </div>
 
